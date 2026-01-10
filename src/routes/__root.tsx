@@ -44,7 +44,14 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           plugins={[
             {
               name: 'Tanstack Router',
-              render: <TanStackRouterDevtoolsPanel />,
+              render: (
+                <TanStackRouterDevtoolsPanel
+                  style={{
+                    height: 'calc(var(--tsd-main-panel-height, 100%) - 1px)',
+                    'color-scheme': 'dark',
+                  }}
+                />
+              ),
             },
           ]}
         />
